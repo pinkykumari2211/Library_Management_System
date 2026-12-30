@@ -1,0 +1,32 @@
+<!-- difference btw extends and include -->
+
+{% extends "base.html" %} {% load static %} {% block title %}BOOKS{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}" />
+{% endblock %} {% block content %}
+<div class="card-container">
+  <h1>Available Books</h1>
+  <div class="card-grid">
+    {% for book in books %}
+    <div class="card">
+     <div class="img" style="height: 240px; overflow: hidden; border-radius: 8px; background-color: #f3f4f6; display: flex; align-items: center; justify-content: center;">
+  <img src="{% static book.img %}" alt="{{ book.title }}" style="width: 100%; height: 100%; object-fit: contain; display: block;" />
+</div>
+      <div class="title-info">
+        <h2>{{ book.title }}</h2>
+        <p>{{ book.author }}</p>
+      </div>
+      <div class="extra-info">
+        <p>₹. {{ book.price }}</p>
+        <a href="{% url 'details' book.id %}">View Details</a>
+      </div>
+    </div>
+    {% empty %}
+    <h1 style="color: red">No Availabale books currently</h1>
+    {% endfor %}
+  </div>
+  <button onclick="do_something()">Click Me</button>
+  <script src="{% static 'js/script.js' %}"></script>
+</div>
+
+{% endblock %}

@@ -1,0 +1,22 @@
+<nav class="nav-container">
+      <div class="left-section">
+        <ul>
+          <li>
+            <a href="{% url 'home' %}">Library ManagementSystem</a>
+          </li>
+          <li>
+            <a href="{% url 'about' %}">About</a>
+          </li>
+          <li>
+            <a href="{% url 'contact' %}">Contact</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="right-section">
+        <form action="/" method="get">
+          <input type="text" placeholder="Search..." name="search" />
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </nav>

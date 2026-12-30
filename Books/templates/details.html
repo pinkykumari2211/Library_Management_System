@@ -1,0 +1,59 @@
+{% extends 'base.html' %}
+
+{% block title %}
+    {% if error %}
+        NOT FOUND
+    {% else %}
+        {{ book.title.upper }}
+    {% endif %}
+{% endblock title %}
+
+{% block extra_css %}
+<style>
+    .text-info {
+        font-size: 25px;
+    }
+</style>
+{% endblock extra_css %}
+
+{% block content %}
+<div>
+    {% if error %}
+        <h1 style="color: red;">{{ error }}</h1>
+    {% else %}
+        <div>
+            <h1>{{ book.title }}</h1>
+
+            <p class="text-info">
+                <strong>ID:</strong>
+                {{ book.id }}
+            </p>
+
+            <p class="text-info">
+                <strong>Price:</strong>
+                Rs. {{ book.price }} /-
+            </p>
+
+            <p class="text-info">
+                <strong>Language:</strong>
+                {{ book.language }}
+            </p>
+
+            <p class="text-info">
+                <strong>Edition:</strong>
+                {{ book.edition }}
+            </p>
+
+            <p class="text-info">
+                <strong>Author:</strong>
+                {{ book.author }}
+            </p>
+
+            <p class="text-info">
+                <strong>Description:</strong><br>
+                {{ book.description }}
+            </p>
+        </div>
+    {% endif %}
+</div>
+{% endblock content %}

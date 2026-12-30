@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f3f4f6;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e40af;
+  padding: 10px 20px;
+}
+
+.left-section ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.left-section ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.left-section ul li a:hover {
+  text-decoration: underline;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+}
+
+.right-section form {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.right-section form input {
+  height: 40px;
+  width: 320px;
+  padding: 0 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.right-section form button {
+  height: 40px;
+  width: 100px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #1e40af;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.card-container {
+  max-width: 1200px;
+  margin: 24px auto;
+  padding: 0 20px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 16px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  overflow: hidden;
+}
+
+.img {
+  height: 240px;
+  background-color: #f3f4f6;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4b5563;
+}
+
+.img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.title-info h2 {
+  margin: 0 0 4px;
+  font-size: 18px;
+}
+
+.title-info p {
+  margin: 0;
+  color: #4b5563;
+  font-size: 14px;
+}
+
+.extra-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+
+.extra-info a {
+  color: #1e40af;
+  text-decoration: none;
+}
